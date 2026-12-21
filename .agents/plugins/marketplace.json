@@ -1,1 +1,1 @@
-{"name":"mcphub-test","plugins":[{"name":"test","source":{"source":"local","path":"./plugins/codex/test"},"category":"Productivity","policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"}}]}
+{"name":"mcphub-develop","plugins":[{"name":"develop","source":{"source":"local","path":"./plugins/codex/develop"},"category":"Productivity","policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"}}]}

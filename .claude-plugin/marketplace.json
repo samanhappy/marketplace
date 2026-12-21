@@ -1,1 +1,1 @@
-{"name":"mcphub-test","owner":{"name":"MCPHub"},"plugins":[{"name":"test","version":"1.0.0-snapshot.hdce164ff230f5d8cedb2c747","description":"MCPHub group test","author":{"name":"MCPHub"},"source":"./plugins/claude/test"}]}
+{"name":"mcphub-develop","owner":{"name":"MCPHub"},"plugins":[{"name":"develop","version":"1.0.0-snapshot.h20d8fb726ac84ccd42ba5293","description":"MCPHub group develop","author":{"name":"MCPHub"},"source":"./plugins/claude/develop"}]}
